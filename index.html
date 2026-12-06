@@ -113,6 +113,24 @@ color:#fff;
     text-align:center;
     line-height:1.5;
 }
+ .iban-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    margin:10px 0;
+}
+
+.iban-row .info{
+    flex:1;
+    margin:0;
+}
+
+.bank-logo{
+    width:30px;
+    height:30px;
+    object-fit:contain;
+}   
 </style>
 </head>
 
@@ -127,7 +145,7 @@ color:#fff;
     <div class="info" id="iban1">
         TR570001000638086610205002
     </div>
-<img class="bank-logo" src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Ziraat_Bankası_logo.svg" alt="Ziraat">
+<img class="bank-logo" src="https://cdn.simpleicons.org/ziraatbankasi" alt="Ziraat">
 </div>
 
 <button class="copy" onclick="copyText('iban1')">
@@ -138,7 +156,7 @@ color:#fff;
     <div class="info" id="iban2">
         TR430004600423888000068232
     </div>
-<img class="bank-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Akbank_logo.svg" alt="Akbank">
+<img class="bank-logo" src="https://cdn.simpleicons.org/akbank" alt="Akbank">
 </div>
 
 <button class="copy" onclick="copyText('iban2')">
